@@ -1,0 +1,48 @@
+{
+  "credit": "Barricade 3D Model for Eaglercraft 26.3",
+  "textures": {
+    "0": "minecraft:item/barricade",
+    "particle": "minecraft:item/barricade"
+  },
+  "elements": [
+    {
+      "name": "board",
+      "from": [0.0, 4.0, 6.5],
+      "to": [16.0, 13.0, 9.5],
+      "faces": {
+        "north": { "uv": [0.0, 4.0, 16.0, 12.0], "texture": "#0" },
+        "south": { "uv": [0.0, 4.0, 16.0, 12.0], "texture": "#0" },
+        "east": { "uv": [0.0, 0.0, 3.0, 9.0], "texture": "#0" },
+        "west": { "uv": [0.0, 0.0, 3.0, 9.0], "texture": "#0" },
+        "up": { "uv": [0.0, 0.0, 16.0, 3.0], "texture": "#0" },
+        "down": { "uv": [0.0, 0.0, 16.0, 3.0], "texture": "#0" }
+      }
+    },
+    {
+      "name": "leg_left",
+      "from": [1.5, 0.0, 5.0],
+      "to": [3.5, 14.0, 11.0],
+      "faces": {
+        "north": { "uv": [0.0, 0.0, 2.0, 14.0], "texture": "#0" },
+        "south": { "uv": [0.0, 0.0, 2.0, 14.0], "texture": "#0" },
+        "east": { "uv": [0.0, 0.0, 6.0, 14.0], "texture": "#0" },
+        "west": { "uv": [0.0, 0.0, 6.0, 14.0], "texture": "#0" },
+        "up": { "uv": [0.0, 0.0, 2.0, 6.0], "texture": "#0" },
+        "down": { "uv": [0.0, 0.0, 2.0, 6.0], "texture": "#0" }
+      }
+    },
+    {
+      "name": "leg_right",
+      "from": [12.5, 0.0, 5.0],
+      "to": [14.5, 14.0, 11.0],
+      "faces": {
+        "north": { "uv": [0.0, 0.0, 2.0, 14.0], "texture": "#0" },
+        "south": { "uv": [0.0, 0.0, 2.0, 14.0], "texture": "#0" },
+        "east": { "uv": [0.0, 0.0, 6.0, 14.0], "texture": "#0" },
+        "west": { "uv": [0.0, 0.0, 6.0, 14.0], "texture": "#0" },
+        "up": { "uv": [0.0, 0.0, 2.0, 6.0], "texture": "#0" },
+        "down": { "uv": [0.0, 0.0, 2.0, 6.0], "texture": "#0" }
+      }
+    }
+  ]
+}
